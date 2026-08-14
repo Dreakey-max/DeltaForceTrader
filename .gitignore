@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# 运行时数据
+prices.db
+risk_state.json
+risk_state.json.bak
+risk_state.json.bak2
+
+# 日志与输出
+*.log
+dryrun_log.txt
+report.txt
+*_out.txt
+
+# 调试截图 / OCR
+bot_*.png
+_nx10_*.png
+_panel_after_click_*.txt
+_sell_panel_ocr.txt
+_sell_qty_ocr.txt
+
+# 菜单运行时参数
+_chain_args.txt
+_trade_args.txt
+_rehearse_args.json
+
+# 第三方 API 参考文档（不属于本项目源码）
+_df_api_docs.md
+_df_readme.md
